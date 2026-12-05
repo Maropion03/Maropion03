@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 44" width="900" height="44" role="img" aria-label="03 Selected Works Header">
+  <title>03 / Selected Works</title>
+  <defs>
+    <style>
+      .sans { font-family: 'Space Grotesk', 'SF Pro Display', 'Segoe UI', 'Helvetica Neue', Arial, sans-serif; }
+      .mono { font-family: 'IBM Plex Mono', 'SFMono-Regular', ui-monospace, Consolas, Menlo, monospace; }
+    </style>
+  </defs>
+  <rect x="0" y="0" width="900" height="44" fill="#E6DEC9"/>
+  <rect x="0" y="0" width="38" height="44" fill="#111111"/>
+  <text x="19" y="26" text-anchor="middle" class="mono" font-size="11" font-weight="700" fill="#F2ECE0">03</text>
+  <text x="54" y="27" class="sans" font-size="15" font-weight="700" letter-spacing="1.8" fill="#111111">SELECTED WORKS</text>
+  <text x="228" y="26" class="mono" font-size="10.2" letter-spacing="0.7" fill="#5C5852">FLAGSHIP SYSTEMS, OPEN-SOURCE &amp; CREATIVE BUILDS</text>
+  <text x="876" y="26" text-anchor="end" class="mono" font-size="10" font-weight="700" letter-spacing="1" fill="#D62828">6 CLICKABLE PLATES ↗</text>
+  <rect x="1" y="1" width="898" height="42" fill="none" stroke="#111111" stroke-width="2"/>
+</svg>

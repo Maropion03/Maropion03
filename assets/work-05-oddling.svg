@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 444 210" width="444" height="210" role="img" aria-label="ODDLING">
+  <title>05 // ODDLING</title>
+  <defs>
+    <style>
+      .sans { font-family: 'Space Grotesk', 'SF Pro Display', 'Segoe UI', 'Helvetica Neue', Arial, sans-serif; }
+      .mono { font-family: 'IBM Plex Mono', 'SFMono-Regular', ui-monospace, Consolas, Menlo, monospace; }
+    </style>
+  </defs>
+  <rect x="0" y="0" width="444" height="210" fill="#F2ECE0"/>
+  <rect x="0" y="0" width="444" height="4" fill="#111111"/>
+
+  <text x="22" y="33" class="mono" font-size="12" font-weight="700" fill="#D62828">05 //</text>
+  <text x="64" y="33" class="mono" font-size="9.2" font-weight="700" letter-spacing="0.8" fill="#5C5852">CONSUMER AI · PWA + MP</text>
+  
+          <rect x="376" y="31" width="16" height="16" fill="#111111"/>
+          <rect x="396" y="31" width="16" height="16" fill="#CFC7B8"/>
+          <rect x="376" y="51" width="16" height="16" fill="#CFC7B8"/>
+          <rect x="396" y="51" width="16" height="16" fill="#111111"/>
+          <rect x="376" y="31" width="16" height="16" fill="#D62828">
+            <animate attributeName="x" values="376;396;396;376" calcMode="discrete" dur="4s" repeatCount="indefinite"/>
+            <animate attributeName="y" values="31;31;51;51" calcMode="discrete" dur="4s" repeatCount="indefinite"/>
+          </rect>
+        
+
+  <text x="22" y="72" class="sans" font-size="20.5" font-weight="700" letter-spacing="-0.4" fill="#111111">ODDLING</text>
+  <text x="22" y="94" class="mono" font-size="9.6" font-weight="700" letter-spacing="0.5" fill="#111111">ANTI-STREAK AI ALTER EGO TOY</text>
+
+  <line x1="22" y1="108" x2="352" y2="108" stroke="#CFC7B8" stroke-width="1"/>
+
+  <text x="22" y="130" class="sans" font-size="11.8" fill="#5C5852">Answer 4 odd questions to hatch an untamed alter ego; 15s daily</text>
+  <text x="22" y="149" class="sans" font-size="11.8" fill="#5C5852">loop mutates 4 visual slots &amp; drops stickers across PWA + Mini App.</text>
+
+  <line x1="22" y1="168" x2="422" y2="168" stroke="#CFC7B8" stroke-width="1"/>
+  <text x="22" y="191" class="mono" font-size="9.2" font-weight="700" letter-spacing="0.5" fill="#111111">15S LOOP · 4-SLOT</text>
+  <text x="234" y="191" class="mono" font-size="9.2" fill="#5C5852">NEXT.JS 16 · PWA</text>
+  <text x="422" y="193" text-anchor="end" class="sans" font-size="16" font-weight="700" fill="#111111">↗</text>
+
+  <rect x="1" y="1" width="442" height="208" fill="none" stroke="#111111" stroke-width="2"/>
+</svg>

@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 276" width="900" height="276" role="img" aria-label="05 Track Record and Crossover Signals">
+  <title>05 / Track Record &amp; Signals</title>
+  <defs>
+    <style>
+      .sans { font-family: 'Space Grotesk', 'SF Pro Display', 'Segoe UI', 'Helvetica Neue', Arial, sans-serif; }
+      .mono { font-family: 'IBM Plex Mono', 'SFMono-Regular', ui-monospace, Consolas, Menlo, monospace; }
+      .pulse { animation: tick 2.2s steps(2, end) infinite; }
+      @keyframes tick { 0%, 49% { opacity: 1; } 50%, 100% { opacity: 0.25; } }
+      @media (prefers-reduced-motion: reduce) { .pulse { animation: none !important; } }
+    </style>
+  </defs>
+
+  <rect x="0" y="0" width="900" height="276" fill="#F2ECE0"/>
+  <rect x="548" y="36" width="352" height="240" fill="#E6DEC9" opacity="0.55"/>
+
+  <rect x="0" y="0" width="900" height="36" fill="#E6DEC9"/>
+  <rect x="0" y="0" width="38" height="36" fill="#111111"/>
+  <text x="19" y="22" text-anchor="middle" class="mono" font-size="11" font-weight="700" fill="#F2ECE0">05</text>
+  <text x="54" y="23" class="sans" font-size="13.5" font-weight="700" letter-spacing="1.8" fill="#111111">TRACK RECORD</text>
+  <text x="194" y="22" class="mono" font-size="9.8" letter-spacing="0.8" fill="#5C5852">EXPERIENCE LEDGER</text>
+
+  <text x="568" y="23" class="sans" font-size="13.5" font-weight="700" letter-spacing="1.8" fill="#111111">CROSSOVER SIGNALS</text>
+  <rect x="868" y="13" width="8" height="8" fill="#D62828" class="pulse"/>
+
+  <line x1="0" y1="36" x2="900" y2="36" stroke="#111111" stroke-width="2"/>
+  <line x1="548" y1="0" x2="548" y2="276" stroke="#111111" stroke-width="1.5"/>
+
+  <!-- LEFT -->
+  <rect x="24" y="54" width="5" height="52" fill="#D62828"/>
+  <text x="42" y="67" class="mono" font-size="9.3" font-weight="700" letter-spacing="0.9" fill="#D62828">2026 · DOCUMENT INTELLIGENCE AI PM</text>
+  <text x="42" y="86" class="sans" font-size="15" font-weight="700" fill="#111111">SoMark · Edge Document AI &amp; Overseas SaaS</text>
+  <text x="42" y="105" class="sans" font-size="11.3" fill="#5C5852">DaYuYan NPU (2nd, Snapdragon AI) · SoScan HarmonyOS 6-mod · Paddle billing UI</text>
+  <line x1="24" y1="120" x2="524" y2="120" stroke="#CFC7B8" stroke-width="1"/>
+
+  <rect x="24" y="134" width="5" height="52" fill="#111111"/>
+  <text x="42" y="147" class="mono" font-size="9.3" font-weight="700" letter-spacing="0.9" fill="#5C5852">2025.11 – 2026.02 · AI PRODUCT MANAGER</text>
+  <text x="42" y="166" class="sans" font-size="15" font-weight="700" fill="#111111">Annpoint Technology · Multi-Agent Systems</text>
+  <text x="42" y="185" class="sans" font-size="11.3" fill="#5C5852">Solo 0→1 CrewAI PRD Review Workbench (2h→3min) · PineScript AI indicator MVP</text>
+  <line x1="24" y1="200" x2="524" y2="200" stroke="#CFC7B8" stroke-width="1"/>
+
+  <rect x="24" y="214" width="5" height="48" fill="#847E75"/>
+  <text x="42" y="227" class="mono" font-size="9.3" font-weight="700" letter-spacing="0.9" fill="#5C5852">FINANCE &amp; ACCOUNTING FOUNDATION</text>
+  <text x="42" y="246" class="sans" font-size="15" font-weight="700" fill="#111111">Guotai Haitong Securities × Accounting Degree</text>
+  <text x="42" y="263" class="sans" font-size="11.3" fill="#5C5852">Bridging commercial ROI discipline with hands-on AI prototyping</text>
+
+  <!-- RIGHT -->
+  <text x="570" y="76" class="sans" font-size="31" font-weight="700" letter-spacing="-1" fill="#111111">6,879</text>
+  <text x="684" y="64" class="mono" font-size="9.2" font-weight="700" fill="#D62828">32.3× ENGAGEMENT</text>
+  <text x="684" y="80" class="sans" font-size="12" font-weight="700" fill="#111111">XHS @Medusa_PM</text>
+  <text x="570" y="100" class="sans" font-size="11" fill="#5C5852">152 notes · 1,423-like viral hit · 4 launches → 45+ GitHub ★</text>
+  <line x1="570" y1="115" x2="876" y2="115" stroke="#CFC7B8" stroke-width="1"/>
+
+  <text x="570" y="154" class="sans" font-size="31" font-weight="700" letter-spacing="-1" fill="#111111">05</text>
+  <text x="626" y="142" class="mono" font-size="9.2" font-weight="700" fill="#5C5852">HI-RES · −14 LUFS</text>
+  <text x="626" y="158" class="sans" font-size="12" font-weight="700" fill="#111111">Nacre Motel (Cloud Music)</text>
+  <text x="570" y="178" class="sans" font-size="11" fill="#5C5852">5 official jazz &amp; bossa singles · 10 Python spectral QA scripts</text>
+  <line x1="570" y1="193" x2="876" y2="193" stroke="#CFC7B8" stroke-width="1"/>
+
+  <text x="570" y="232" class="sans" font-size="31" font-weight="700" letter-spacing="-1" fill="#111111">220+</text>
+  <text x="674" y="220" class="mono" font-size="9.2" font-weight="700" fill="#5C5852">72 TOOLS · 92 TERMS</text>
+  <text x="674" y="236" class="sans" font-size="12" font-weight="700" fill="#111111">Web UI/UX Master OS</text>
+  <text x="570" y="256" class="sans" font-size="11" fill="#5C5852">220+ primary sources distilled into an open Agentic CLI</text>
+
+  <rect x="1" y="1" width="898" height="274" fill="none" stroke="#111111" stroke-width="2"/>
+</svg>

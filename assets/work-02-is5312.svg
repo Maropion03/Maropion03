@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 444 210" width="444" height="210" role="img" aria-label="IS5312 LEARNING LAB">
+  <title>02 // IS5312 LEARNING LAB</title>
+  <defs>
+    <style>
+      .sans { font-family: 'Space Grotesk', 'SF Pro Display', 'Segoe UI', 'Helvetica Neue', Arial, sans-serif; }
+      .mono { font-family: 'IBM Plex Mono', 'SFMono-Regular', ui-monospace, Consolas, Menlo, monospace; }
+    </style>
+  </defs>
+  <rect x="0" y="0" width="444" height="210" fill="#F2ECE0"/>
+  <rect x="0" y="0" width="444" height="4" fill="#111111"/>
+
+  <text x="22" y="33" class="mono" font-size="12" font-weight="700" fill="#D62828">02 //</text>
+  <text x="64" y="33" class="mono" font-size="9.2" font-weight="700" letter-spacing="0.8" fill="#5C5852">★ 22 · TOP STARRED</text>
+  
+          <rect x="372" y="54" width="11" height="14" fill="#9A948A">
+            <animate attributeName="height" values="14;26;14" dur="2.4s" begin="0s" repeatCount="indefinite"/>
+            <animate attributeName="y" values="54;42;54" dur="2.4s" begin="0s" repeatCount="indefinite"/>
+          </rect>
+          <rect x="386" y="42" width="11" height="26" fill="#5C5852">
+            <animate attributeName="height" values="26;38;26" dur="2.4s" begin="0.4s" repeatCount="indefinite"/>
+            <animate attributeName="y" values="42;30;42" dur="2.4s" begin="0.4s" repeatCount="indefinite"/>
+          </rect>
+          <rect x="400" y="30" width="11" height="38" fill="#111111"/>
+          <rect x="400" y="30" width="11" height="5" fill="#D62828"/>
+        
+
+  <text x="22" y="72" class="sans" font-size="20.5" font-weight="700" letter-spacing="-0.4" fill="#111111">IS5312 LEARNING LAB</text>
+  <text x="22" y="94" class="mono" font-size="9.6" font-weight="700" letter-spacing="0.5" fill="#111111">INTERACTIVE PYTHON &amp; AUTO-GRADING WORKSPACE</text>
+
+  <line x1="22" y1="108" x2="352" y2="108" stroke="#CFC7B8" stroke-width="1"/>
+
+  <text x="22" y="130" class="sans" font-size="11.8" fill="#5C5852">Local zero-setup workspace combining interactive lessons with</text>
+  <text x="22" y="149" class="sans" font-size="11.8" fill="#5C5852">automated grading. Organic launch drove 22★ &amp; 128 saves.</text>
+
+  <line x1="22" y1="168" x2="422" y2="168" stroke="#CFC7B8" stroke-width="1"/>
+  <text x="22" y="191" class="mono" font-size="9.2" font-weight="700" letter-spacing="0.5" fill="#111111">★ 22 STARS · 128 SAVES</text>
+  <text x="234" y="191" class="mono" font-size="9.2" fill="#5C5852">HTML · PYTHON</text>
+  <text x="422" y="193" text-anchor="end" class="sans" font-size="16" font-weight="700" fill="#111111">↗</text>
+
+  <rect x="1" y="1" width="442" height="208" fill="none" stroke="#111111" stroke-width="2"/>
+</svg>

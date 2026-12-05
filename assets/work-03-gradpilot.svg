@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 444 210" width="444" height="210" role="img" aria-label="GRADPILOT">
+  <title>03 // GRADPILOT</title>
+  <defs>
+    <style>
+      .sans { font-family: 'Space Grotesk', 'SF Pro Display', 'Segoe UI', 'Helvetica Neue', Arial, sans-serif; }
+      .mono { font-family: 'IBM Plex Mono', 'SFMono-Regular', ui-monospace, Consolas, Menlo, monospace; }
+    </style>
+  </defs>
+  <rect x="0" y="0" width="444" height="210" fill="#F2ECE0"/>
+  <rect x="0" y="0" width="444" height="4" fill="#111111"/>
+
+  <text x="22" y="33" class="mono" font-size="12" font-weight="700" fill="#D62828">03 //</text>
+  <text x="64" y="33" class="mono" font-size="9.2" font-weight="700" letter-spacing="0.8" fill="#5C5852">★ 16 · AGENT SKILL</text>
+  
+          <g>
+            <animateTransform attributeName="transform" type="rotate" values="-12 394 50;12 394 50;-12 394 50" dur="5s" repeatCount="indefinite"/>
+            <polygon points="394,28 413,68 394,58 375,68" fill="#111111"/>
+            <polygon points="394,28 413,68 394,58" fill="#D62828"/>
+          </g>
+          <circle cx="394" cy="50" r="3.5" fill="#F2ECE0"/>
+        
+
+  <text x="22" y="72" class="sans" font-size="20.5" font-weight="700" letter-spacing="-0.4" fill="#111111">GRADPILOT</text>
+  <text x="22" y="94" class="mono" font-size="9.6" font-weight="700" letter-spacing="0.5" fill="#111111">AI GRADUATE ADMISSIONS STRATEGY SKILL</text>
+
+  <line x1="22" y1="108" x2="352" y2="108" stroke="#CFC7B8" stroke-width="1"/>
+
+  <text x="22" y="130" class="sans" font-size="11.8" fill="#5C5852">Modular SKILL.md and on-demand rubrics for profile audits,</text>
+  <text x="22" y="149" class="sans" font-size="11.8" fill="#5C5852">school tiering &amp; SOP strategy on Claude Code and Codex CLI.</text>
+
+  <line x1="22" y1="168" x2="422" y2="168" stroke="#CFC7B8" stroke-width="1"/>
+  <text x="22" y="191" class="mono" font-size="9.2" font-weight="700" letter-spacing="0.5" fill="#111111">★ 16 STARS · AGENT OS</text>
+  <text x="234" y="191" class="mono" font-size="9.2" fill="#5C5852">SKILL.MD · CLI</text>
+  <text x="422" y="193" text-anchor="end" class="sans" font-size="16" font-weight="700" fill="#111111">↗</text>
+
+  <rect x="1" y="1" width="442" height="208" fill="none" stroke="#111111" stroke-width="2"/>
+</svg>

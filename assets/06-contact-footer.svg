@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 146" width="900" height="146" role="img" aria-label="06 Contact and Colophon Banner">
+  <title>06 / Contact — Let's Make Something Matter</title>
+  <defs>
+    <style>
+      .sans { font-family: 'Space Grotesk', 'SF Pro Display', 'Segoe UI', 'Helvetica Neue', Arial, sans-serif; }
+      .mono { font-family: 'IBM Plex Mono', 'SFMono-Regular', ui-monospace, Consolas, Menlo, monospace; }
+      .marquee { animation: scrollX 22s linear infinite; }
+      @keyframes scrollX { from { transform: translateX(0px); } to { transform: translateX(-692px); } }
+      @media (prefers-reduced-motion: reduce) { .marquee { animation: none !important; } }
+    </style>
+    <clipPath id="ticker-clip">
+      <rect x="2" y="2" width="896" height="28"/>
+    </clipPath>
+  </defs>
+
+  <rect x="0" y="0" width="900" height="146" fill="#111111"/>
+
+  <rect x="0" y="0" width="900" height="30" fill="#0A0A0A"/>
+  <g clip-path="url(#ticker-clip)">
+    <g class="marquee">
+      <text x="0" y="19" class="mono" font-size="9.8" font-weight="600" letter-spacing="1.7" fill="#8E8980">IDEAS, MADE TANGIBLE  ■  AI PRODUCT MANAGER &amp; BUILDER  ■  BUILD IN PUBLIC  ■  MAROPION.FUN  ■  IDEAS, MADE TANGIBLE  ■  AI PRODUCT MANAGER &amp; BUILDER  ■  BUILD IN PUBLIC  ■  MAROPION.FUN  ■  IDEAS, MADE TANGIBLE  ■  AI PRODUCT MANAGER &amp; BUILDER  ■  BUILD IN PUBLIC  ■  MAROPION.FUN  ■  </text>
+    </g>
+  </g>
+  <line x1="0" y1="30" x2="900" y2="30" stroke="#33302D" stroke-width="1"/>
+  <rect x="0" y="30" width="8" height="116" fill="#D62828"/>
+
+  <text x="36" y="76" class="sans" font-size="30" font-weight="700" letter-spacing="-0.6" fill="#F2ECE0">LET’S MAKE SOMETHING MATTER.</text>
+  <text x="36" y="104" class="sans" font-size="13" fill="#CFC7B8">For an AI product role, or an idea worth bringing to life — the next build starts with a conversation.</text>
+  <text x="36" y="128" class="mono" font-size="9.2" letter-spacing="0.9" fill="#7D7870">COLOPHON // 3-COLOR CONSTRUCTIVIST LITHO · PURE SVG · ZERO JS · GITHUB.COM/MAROPION03</text>
+
+  <line x1="784" y1="30" x2="784" y2="146" stroke="#33302D" stroke-width="1"/>
+  <circle cx="842" cy="86" r="38" fill="none" stroke="#D62828" stroke-width="1.2" stroke-dasharray="10 6">
+    <animateTransform attributeName="transform" type="rotate" from="0 842 86" to="360 842 86" dur="28s" repeatCount="indefinite"/>
+  </circle>
+  <g transform="translate(822, 62) scale(2.5)" fill="#F2ECE0" shape-rendering="crispEdges">
+    
+  <rect x="6" y="1" width="4" height="1"/>
+  <rect x="4" y="2" width="8" height="1"/>
+  <rect x="3" y="3" width="10" height="1"/>
+  <rect x="2" y="4" width="12" height="2"/>
+  <rect x="2" y="6" width="4" height="1"/>
+  <rect x="7" y="6" width="2" height="1"/>
+  <rect x="10" y="6" width="4" height="1"/>
+  <rect x="2" y="7" width="12" height="1"/>
+  <rect x="3" y="8" width="1" height="3"/>
+  <rect x="5" y="8" width="1" height="4"/>
+  <rect x="4" y="12" width="1" height="1"/>
+  <rect x="7" y="8" width="1" height="6"/>
+  <rect x="7" y="14" width="1" height="1"/>
+  <rect x="9" y="8" width="1" height="5"/>
+  <rect x="10" y="13" width="1" height="1"/>
+  <rect x="11" y="8" width="1" height="4"/>
+  <rect x="12" y="12" width="1" height="1"/>
+  <rect x="13" y="8" width="1" height="3"/>
+
+  </g>
+  <rect x="837" y="77" width="2.5" height="2.5" fill="#D62828"/>
+  <rect x="844.5" y="77" width="2.5" height="2.5" fill="#D62828"/>
+  <text x="842" y="136" text-anchor="middle" class="mono" font-size="8.8" font-weight="700" letter-spacing="1.7" fill="#F2ECE0">MAROPION</text>
+
+  <rect x="1" y="1" width="898" height="144" fill="none" stroke="#111111" stroke-width="2"/>
+</svg>

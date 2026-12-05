@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 444 210" width="444" height="210" role="img" aria-label="NACRE MOTEL / MELOSCAPE">
+  <title>06 // NACRE MOTEL / MELOSCAPE</title>
+  <defs>
+    <style>
+      .sans { font-family: 'Space Grotesk', 'SF Pro Display', 'Segoe UI', 'Helvetica Neue', Arial, sans-serif; }
+      .mono { font-family: 'IBM Plex Mono', 'SFMono-Regular', ui-monospace, Consolas, Menlo, monospace; }
+    </style>
+  </defs>
+  <rect x="0" y="0" width="444" height="210" fill="#F2ECE0"/>
+  <rect x="0" y="0" width="444" height="4" fill="#111111"/>
+
+  <text x="22" y="33" class="mono" font-size="12" font-weight="700" fill="#D62828">06 //</text>
+  <text x="64" y="33" class="mono" font-size="9.2" font-weight="700" letter-spacing="0.8" fill="#5C5852">AIGC AUDIO × VISUAL</text>
+  
+          <circle cx="394" cy="49" r="20" fill="#111111"/>
+          <g>
+            <animateTransform attributeName="transform" type="rotate" from="0 394 49" to="360 394 49" dur="10s" repeatCount="indefinite"/>
+            <circle cx="394" cy="49" r="13" fill="none" stroke="#F2ECE0" stroke-width="1.2" stroke-dasharray="10 5"/>
+            <line x1="394" y1="33" x2="394" y2="39" stroke="#D62828" stroke-width="2"/>
+          </g>
+          <circle cx="394" cy="49" r="5" fill="#D62828"/>
+          <circle cx="394" cy="49" r="1.5" fill="#F2ECE0"/>
+        
+
+  <text x="22" y="72" class="sans" font-size="20.5" font-weight="700" letter-spacing="-0.4" fill="#111111">NACRE MOTEL / MELOSCAPE</text>
+  <text x="22" y="94" class="mono" font-size="9.6" font-weight="700" letter-spacing="0.5" fill="#111111">MASTERED AI RELEASES &amp; LIVE AUDIO VISUALIZER</text>
+
+  <line x1="22" y1="108" x2="352" y2="108" stroke="#CFC7B8" stroke-width="1"/>
+
+  <text x="22" y="130" class="sans" font-size="11.8" fill="#5C5852">5 jazz &amp; bossa nova singles mastered to −14 LUFS via 10 Python</text>
+  <text x="22" y="149" class="sans" font-size="11.8" fill="#5C5852">QA scripts, paired with Meloscape Web Audio beat visualizer.</text>
+
+  <line x1="22" y1="168" x2="422" y2="168" stroke="#CFC7B8" stroke-width="1"/>
+  <text x="22" y="191" class="mono" font-size="9.2" font-weight="700" letter-spacing="0.5" fill="#111111">5 RELEASES · −14 LUFS</text>
+  <text x="234" y="191" class="mono" font-size="9.2" fill="#5C5852">SUNO · WEB AUDIO</text>
+  <text x="422" y="193" text-anchor="end" class="sans" font-size="16" font-weight="700" fill="#111111">↗</text>
+
+  <rect x="1" y="1" width="442" height="208" fill="none" stroke="#111111" stroke-width="2"/>
+</svg>

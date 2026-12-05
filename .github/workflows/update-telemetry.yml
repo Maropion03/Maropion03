@@ -1,0 +1,40 @@
+name: Update Constructivist GitHub Telemetry
+
+on:
+  schedule:
+    # Run daily at 02:00 UTC (10:00 Beijing Time)
+    - cron: "0 2 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  update-telemetry:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout profile repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Regenerate telemetry SVGs from GitHub GraphQL
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          GH_USERNAME: Maropion03
+        run: python3 scripts/update_telemetry.py
+
+      - name: Commit and push updated SVGs if changed
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          if ! git diff --quiet assets/02-telemetry.svg assets/stamp-04-github.svg; then
+            git add assets/02-telemetry.svg assets/stamp-04-github.svg
+            git commit -m "chore(telemetry): sync live GitHub stats"
+            git push
+          else
+            echo "No telemetry changes detected."
+          fi

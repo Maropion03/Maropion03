@@ -1,0 +1,128 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 304" width="900" height="304" role="img" aria-label="04 Builder Workflow 3-Stage State Machine">
+  <title>04 / Builder Workflow — Define, Build, Launch</title>
+  <defs>
+    <style>
+      .sans { font-family: 'Space Grotesk', 'SF Pro Display', 'Segoe UI', 'Helvetica Neue', Arial, sans-serif; }
+      .mono { font-family: 'IBM Plex Mono', 'SFMono-Regular', ui-monospace, Consolas, Menlo, monospace; }
+      .cur { animation: curBlink 0.9s steps(2, end) infinite; }
+      @keyframes curBlink { 0%, 49% { opacity: 1; } 50%, 100% { opacity: 0; } }
+      @media (prefers-reduced-motion: reduce) { .cur { animation: none !important; } }
+    </style>
+  </defs>
+
+  <rect x="0" y="0" width="900" height="304" fill="#F2ECE0"/>
+
+  <rect x="0" y="0" width="900" height="36" fill="#E6DEC9"/>
+  <rect x="0" y="0" width="38" height="36" fill="#111111"/>
+  <text x="19" y="22" text-anchor="middle" class="mono" font-size="11" font-weight="700" fill="#F2ECE0">04</text>
+  <text x="54" y="23" class="sans" font-size="13.5" font-weight="700" letter-spacing="1.8" fill="#111111">BUILDER WORKFLOW</text>
+  <text x="234" y="22" class="mono" font-size="10.2" letter-spacing="0.7" fill="#5C5852">END-TO-END PRODUCT EXECUTION LOOP</text>
+  <text x="876" y="22" text-anchor="end" class="mono" font-size="9.8" letter-spacing="0.9" fill="#5C5852">STATE MACHINE · 12S CYCLE</text>
+  <line x1="0" y1="36" x2="900" y2="36" stroke="#111111" stroke-width="2"/>
+
+  <line x1="306" y1="36" x2="306" y2="304" stroke="#111111" stroke-width="1.5"/>
+
+  <!-- Stage 1 -->
+  <rect x="0" y="36" width="305" height="89" fill="#E6DEC9" opacity="0">
+    <animate attributeName="opacity" values="1;1;0;0;0" keyTimes="0;0.325;0.333;0.99;1" dur="12s" repeatCount="indefinite"/>
+  </rect>
+  <rect x="0" y="36" width="8" height="89" fill="#D62828" opacity="0">
+    <animate attributeName="opacity" values="1;1;0;0;0" keyTimes="0;0.325;0.333;0.99;1" dur="12s" repeatCount="indefinite"/>
+  </rect>
+  <text x="24" y="64" class="mono" font-size="9.8" font-weight="700" letter-spacing="1.1" fill="#5C5852">STAGE 01 // 00–04S
+    <animate attributeName="fill" values="#D62828;#D62828;#5C5852;#5C5852;#5C5852" keyTimes="0;0.325;0.333;0.99;1" dur="12s" repeatCount="indefinite"/>
+  </text>
+  <text x="24" y="88" class="sans" font-size="20" font-weight="700" fill="#111111">01. DEFINE</text>
+  <text x="24" y="109" class="mono" font-size="10" fill="#5C5852">RESEARCH · PRDS · METRICS</text>
+  <line x1="0" y1="125" x2="306" y2="125" stroke="#CFC7B8" stroke-width="1"/>
+
+  <!-- Stage 2 -->
+  <rect x="0" y="125" width="305" height="89" fill="#E6DEC9" opacity="0">
+    <animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.328;0.333;0.658;0.666;1" dur="12s" repeatCount="indefinite"/>
+  </rect>
+  <rect x="0" y="125" width="8" height="89" fill="#D62828" opacity="0">
+    <animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.328;0.333;0.658;0.666;1" dur="12s" repeatCount="indefinite"/>
+  </rect>
+  <text x="24" y="153" class="mono" font-size="9.8" font-weight="700" letter-spacing="1.1" fill="#5C5852">STAGE 02 // 04–08S
+    <animate attributeName="fill" values="#5C5852;#5C5852;#D62828;#D62828;#5C5852;#5C5852" keyTimes="0;0.328;0.333;0.658;0.666;1" dur="12s" repeatCount="indefinite"/>
+  </text>
+  <text x="24" y="177" class="sans" font-size="20" font-weight="700" fill="#111111">02. BUILD</text>
+  <text x="24" y="198" class="mono" font-size="10" fill="#5C5852">EVALS · FULL-STACK · NPU</text>
+  <line x1="0" y1="214" x2="306" y2="214" stroke="#CFC7B8" stroke-width="1"/>
+
+  <!-- Stage 3 -->
+  <rect x="0" y="214" width="305" height="90" fill="#E6DEC9" opacity="0">
+    <animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;0.662;0.667;0.992;1" dur="12s" repeatCount="indefinite"/>
+  </rect>
+  <rect x="0" y="214" width="8" height="90" fill="#D62828" opacity="0">
+    <animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;0.662;0.667;0.992;1" dur="12s" repeatCount="indefinite"/>
+  </rect>
+  <text x="24" y="242" class="mono" font-size="9.8" font-weight="700" letter-spacing="1.1" fill="#5C5852">STAGE 03 // 08–12S
+    <animate attributeName="fill" values="#5C5852;#5C5852;#D62828;#D62828;#5C5852" keyTimes="0;0.662;0.667;0.992;1" dur="12s" repeatCount="indefinite"/>
+  </text>
+  <text x="24" y="266" class="sans" font-size="20" font-weight="700" fill="#111111">03. LAUNCH</text>
+  <text x="24" y="287" class="mono" font-size="10" fill="#5C5852">BUILD IN PUBLIC · GROWTH</text>
+
+  <!-- RIGHT SPEC VIEWPORT -->
+  <rect x="330" y="54" width="546" height="210" fill="#E6DEC9" stroke="#111111" stroke-width="1.5"/>
+  <rect x="330" y="54" width="546" height="30" fill="#F2ECE0" stroke="#111111" stroke-width="1.5"/>
+
+  <!-- Scene 1 -->
+  <g opacity="1">
+    <animate attributeName="opacity" values="1;1;0;0;0" keyTimes="0;0.325;0.333;0.992;1" dur="12s" repeatCount="indefinite"/>
+    <rect x="330" y="54" width="122" height="30" fill="#111111"/>
+    <text x="391" y="73" text-anchor="middle" class="mono" font-size="9.8" font-weight="700" fill="#F2ECE0">PRD_SPEC.MD</text>
+    <text x="466" y="73" class="mono" font-size="9.8" fill="#5C5852">01 / BUSINESS PROBLEM → AI SPEC</text>
+
+    <text x="352" y="114" class="mono" font-size="11.2" font-weight="700" fill="#D62828">$ research --competitors 20+ --domain "doc-ai"</text>
+    <text x="352" y="140" class="mono" font-size="11" fill="#111111">[OK] Audited 20+ document AI products on tables &amp; Agentic OCR</text>
+    <text x="352" y="165" class="mono" font-size="11" fill="#111111">[OK] Shipped 3-Agent CrewAI PRD review (Eng / Design / QA)</text>
+    <text x="352" y="190" class="mono" font-size="11" font-weight="700" fill="#111111">[→] Cut review draft time 2h → 3min · 25 specs<tspan dx="6" fill="#D62828" class="cur">█</tspan></text>
+
+    <line x1="352" y1="212" x2="854" y2="212" stroke="#C5BDAB" stroke-width="1"/>
+    <text x="352" y="238" class="mono" font-size="9.4" font-weight="700" fill="#111111">20+ COMPETITORS AUDITED   ·   REVIEW 2H → 3MIN   ·   220+ UX SOURCES</text>
+  </g>
+
+  <!-- Scene 2 -->
+  <g opacity="0">
+    <animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.328;0.333;0.658;0.666;1" dur="12s" repeatCount="indefinite"/>
+    <rect x="330" y="54" width="134" height="30" fill="#111111"/>
+    <text x="397" y="73" text-anchor="middle" class="mono" font-size="9.8" font-weight="700" fill="#F2ECE0">EVAL_ENGINE.PY</text>
+    <text x="478" y="73" class="mono" font-size="9.8" fill="#5C5852">02 / PROTOTYPE → SHIPPED SYSTEM</text>
+
+    <text x="352" y="114" class="mono" font-size="11.2" font-weight="700" fill="#D62828">$ eval-studio run --mode dual --dims faith,rel,coh</text>
+    <text x="352" y="140" class="mono" font-size="11" fill="#111111">[OK] Eval Studio v2: Terminal Lab × Bureau Report dual UI</text>
+    <text x="352" y="165" class="mono" font-size="11" fill="#111111">[OK] DaYuYan Snapdragon NPU engine + SoScan HarmonyOS 6-mod</text>
+    <text x="352" y="190" class="mono" font-size="11" font-weight="700" fill="#111111">[→] Shipping React 19 · Next.js · FastAPI · Swift<tspan dx="6" fill="#D62828" class="cur">█</tspan></text>
+
+    <line x1="352" y1="212" x2="854" y2="212" stroke="#C5BDAB" stroke-width="1"/>
+    <text x="352" y="238" class="mono" font-size="9.4" font-weight="700" fill="#111111">3-DIM DIFF REGRESSION   ·   ZERO-CLOUD NPU   ·   PWA + HARMONYOS</text>
+  </g>
+
+  <!-- Scene 3 -->
+  <g opacity="0">
+    <animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;0.662;0.667;0.992;1" dur="12s" repeatCount="indefinite"/>
+    <rect x="330" y="54" width="140" height="30" fill="#111111"/>
+    <text x="400" y="73" text-anchor="middle" class="mono" font-size="9.8" font-weight="700" fill="#F2ECE0">GROWTH_LOOP.LOG</text>
+    <text x="484" y="73" class="mono" font-size="9.8" fill="#5C5852">03 / BUILD IN PUBLIC → ORGANIC STARS</text>
+
+    <text x="352" y="114" class="mono" font-size="11.2" font-weight="700" fill="#D62828">$ funnel report --channel xhs --handle @Medusa_PM</text>
+    <text x="352" y="140" class="mono" font-size="11" fill="#111111">[OK] 6,879 likes &amp; saves across 152 notes (32.3× ratio)</text>
+    <text x="352" y="165" class="mono" font-size="11" fill="#111111">[OK] IS5312 (22★) · Gradpilot (16★) · ChiliChill Skin (7★)</text>
+    <text x="352" y="190" class="mono" font-size="11" font-weight="700" fill="#111111">[→] 4 product launch posts → 45+ organic GitHub ★<tspan dx="6" fill="#D62828" class="cur">█</tspan></text>
+
+    <line x1="352" y1="212" x2="854" y2="212" stroke="#C5BDAB" stroke-width="1"/>
+    <text x="352" y="238" class="mono" font-size="9.4" font-weight="700" fill="#111111">6,879 ENGAGEMENTS · 32.3×   ·   45+ STARS   ·   5 CLOUD RELEASES</text>
+  </g>
+
+  <rect x="330" y="278" width="546" height="6" fill="#D4CCB9"/>
+  <rect x="330" y="278" width="0" height="6" fill="#D62828">
+    <animate attributeName="width" values="0;546" dur="4s" repeatCount="indefinite"/>
+  </rect>
+  <rect x="330" y="274" width="6" height="14" fill="#111111">
+    <animate attributeName="x" values="330;870" dur="4s" repeatCount="indefinite"/>
+  </rect>
+
+  <rect x="1" y="1" width="898" height="302" fill="none" stroke="#111111" stroke-width="2"/>
+</svg>

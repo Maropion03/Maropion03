@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 444 210" width="444" height="210" role="img" aria-label="DAYUYAN ENGINE">
+  <title>04 // DAYUYAN ENGINE</title>
+  <defs>
+    <style>
+      .sans { font-family: 'Space Grotesk', 'SF Pro Display', 'Segoe UI', 'Helvetica Neue', Arial, sans-serif; }
+      .mono { font-family: 'IBM Plex Mono', 'SFMono-Regular', ui-monospace, Consolas, Menlo, monospace; }
+    </style>
+  </defs>
+  <rect x="0" y="0" width="444" height="210" fill="#F2ECE0"/>
+  <rect x="0" y="0" width="444" height="4" fill="#111111"/>
+
+  <text x="22" y="33" class="mono" font-size="12" font-weight="700" fill="#D62828">04 //</text>
+  <text x="64" y="33" class="mono" font-size="9.2" font-weight="700" letter-spacing="0.8" fill="#5C5852">2ND PLACE · SNAPDRAGON AI</text>
+  
+          <polygon points="394,27 416,49 394,71 372,49" fill="none" stroke="#111111" stroke-width="2"/>
+          <polygon points="394,33 410,49 394,65 378,49" fill="none" stroke="#D62828" stroke-width="1.5">
+            <animate attributeName="opacity" values="0.2;1;0.2" dur="2.6s" repeatCount="indefinite"/>
+          </polygon>
+          <rect x="387" y="42" width="14" height="14" fill="#111111"/>
+          <rect x="391" y="46" width="6" height="6" fill="#D62828"/>
+        
+
+  <text x="22" y="72" class="sans" font-size="20.5" font-weight="700" letter-spacing="-0.4" fill="#111111">DAYUYAN ENGINE</text>
+  <text x="22" y="94" class="mono" font-size="9.6" font-weight="700" letter-spacing="0.5" fill="#111111">ON-DEVICE NPU DOCUMENT INTELLIGENCE</text>
+
+  <line x1="22" y1="108" x2="352" y2="108" stroke="#CFC7B8" stroke-width="1"/>
+
+  <text x="22" y="130" class="sans" font-size="11.8" fill="#5C5852">Runner-up, 2025 Snapdragon AI Challenge (AI PC Creative).</text>
+  <text x="22" y="149" class="sans" font-size="11.8" fill="#5C5852">Local PDF/OCR verdict engine for resumes &amp; contracts, zero cloud.</text>
+
+  <line x1="22" y1="168" x2="422" y2="168" stroke="#CFC7B8" stroke-width="1"/>
+  <text x="22" y="191" class="mono" font-size="9.2" font-weight="700" letter-spacing="0.5" fill="#111111">ZERO CLOUD · NPU</text>
+  <text x="234" y="191" class="mono" font-size="9.2" fill="#5C5852">SNAPDRAGON · OCR</text>
+  <text x="422" y="193" text-anchor="end" class="sans" font-size="16" font-weight="700" fill="#111111">↗</text>
+
+  <rect x="1" y="1" width="442" height="208" fill="none" stroke="#111111" stroke-width="2"/>
+</svg>

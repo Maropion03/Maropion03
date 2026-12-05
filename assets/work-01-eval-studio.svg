@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 444 210" width="444" height="210" role="img" aria-label="EVAL STUDIO V2">
+  <title>01 // EVAL STUDIO V2</title>
+  <defs>
+    <style>
+      .sans { font-family: 'Space Grotesk', 'SF Pro Display', 'Segoe UI', 'Helvetica Neue', Arial, sans-serif; }
+      .mono { font-family: 'IBM Plex Mono', 'SFMono-Regular', ui-monospace, Consolas, Menlo, monospace; }
+    </style>
+  </defs>
+  <rect x="0" y="0" width="444" height="210" fill="#111111"/>
+  <rect x="0" y="0" width="444" height="4" fill="#D62828"/>
+
+  <text x="22" y="33" class="mono" font-size="12" font-weight="700" fill="#D62828">01 //</text>
+  <rect x="64" y="19" width="154" height="20" fill="#D62828"/><text x="72" y="33" class="mono" font-size="9.2" font-weight="700" letter-spacing="0.7" fill="#F2ECE0">FLAGSHIP · LLM EVAL</text>
+  
+          <g>
+            <animateTransform attributeName="transform" type="rotate" values="0 394 48;180 394 48;180 394 48;360 394 48;360 394 48" keyTimes="0;0.18;0.5;0.68;1" dur="7s" repeatCount="indefinite"/>
+            <circle cx="394" cy="48" r="20" fill="#F2ECE0"/>
+            <path d="M 394 28 A 20 20 0 0 1 394 68 Z" fill="#D62828"/>
+            <rect x="387" y="41" width="14" height="14" fill="#111111"/>
+          </g>
+        
+
+  <text x="22" y="72" class="sans" font-size="20.5" font-weight="700" letter-spacing="-0.4" fill="#F2ECE0">EVAL STUDIO V2</text>
+  <text x="22" y="94" class="mono" font-size="9.6" font-weight="700" letter-spacing="0.5" fill="#CFC7B8">DUAL-MODE LLM EVALUATION WORKBENCH</text>
+
+  <line x1="22" y1="108" x2="352" y2="108" stroke="#383531" stroke-width="1"/>
+
+  <text x="22" y="130" class="sans" font-size="11.8" fill="#B5AEA2">Pairs Terminal Lab live matrix runs with printable Bureau Report</text>
+  <text x="22" y="149" class="sans" font-size="11.8" fill="#B5AEA2">decision books. 3-dim metrics, diff regression &amp; local SQLite.</text>
+
+  <line x1="22" y1="168" x2="422" y2="168" stroke="#383531" stroke-width="1"/>
+  <text x="22" y="191" class="mono" font-size="9.2" font-weight="700" letter-spacing="0.5" fill="#D62828">LAB × BUREAU DUAL UI</text>
+  <text x="234" y="191" class="mono" font-size="9.2" fill="#B5AEA2">REACT 19 · FASTAPI</text>
+  <text x="422" y="193" text-anchor="end" class="sans" font-size="16" font-weight="700" fill="#D62828">↗</text>
+
+  <rect x="1" y="1" width="442" height="208" fill="none" stroke="#111111" stroke-width="2"/>
+</svg>
